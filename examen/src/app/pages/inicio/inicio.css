@@ -1,0 +1,12 @@
+.hero {
+  background: linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)),
+  url('https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?q=80&w=1200');
+  background-size: cover;
+  background-position: center;
+}
+
+.producto-img {
+  height: 350px;
+  object-fit: contain;
+  padding: 20px;
+}
